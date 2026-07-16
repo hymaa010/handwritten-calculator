@@ -1,0 +1,4 @@
+flask
+joblib
+numpy
+opencv-python
