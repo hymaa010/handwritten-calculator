@@ -2,6 +2,9 @@
 
 A Flask web application that recognizes handwritten digits and math operators using SVM classifiers. Draw numbers and operators on HTML5 canvases and get real-time predictions with a live calculation history.
 
+<img width="1920" height="975" alt="image" src="https://github.com/user-attachments/assets/6d0dbb4f-9bb9-4be1-9548-ae207d30efa8" />
+
+
 ## Demo
 
 1. Draw **Number 1** on the first canvas
